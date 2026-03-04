@@ -1,0 +1,17 @@
+hf_cache/
+nlp_env/
+*.out
+ensemble_output/seed_*/
+
+
+data/                        
+ablation_no_kw/          
+
+# Python noise
+__pycache__/
+*.pyc
+*.pyo
+.ipynb_checkpoints/
+
+
+*.npy
