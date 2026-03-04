@@ -42,7 +42,7 @@ Download from the official SemEval 2022 Task 4 repository and place files in `da
 - `dev_semeval_parids-labels.csv`
 - `task4_test.tsv`
 
-All four files are available from the [task repository](https://github.com/Perez-Almendros/SemEval2022-Task4-PatronizingAndCondescendingLanguageDetection).
+All four files are available from the [task repository](https://github.com/Perez-AlmendrosC/dontpatronizeme).
 
 ---
 
